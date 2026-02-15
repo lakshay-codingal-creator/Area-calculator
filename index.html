@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var running = 1
+        while (running == 1){
+        var ch = prompt("Welcome to area calculator \n plese enter your choice\n 1.   area of rectangle\n 2.   area of circle\n 3.   area of triangle\n 4.   Exit")
+        if (ch == "1")
+    {
+        var l = prompt("Enter the length: ")
+        var b = prompt("Enter the breadth: ")
+        var a = Number(l)*Number(b)
+        alert("The area is "+a)
+    }
+        else if (ch == "2")
+    {
+        const pi = 3.14
+        var r = prompt("Enter the radius: ")
+        var a = Number(r)*pi*Number(r)
+        alert("The area is "+a)
+    }
+        else if (ch == "3")
+    {
+        var b = prompt("Enter the base: ")
+        var h = prompt("Enter the hight: ")
+        var a = (1/2)*Number(b)*Number(h)
+        alert("The area is "+a)
+    }
+        else if (ch == 4){
+            running = 0
+            break
+        }
+        else{
+        alert("Innvalid choice!")
+        }
+    }
+    </script>
+</body>
+</html>
